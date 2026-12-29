@@ -1,24 +1,9 @@
-#include "warmup.h"
-
 #include <stdio.h>
-#include <stdlib.h>
 
 int main(void) {
-#ifdef __STDC_VERSION__
-    long stdc_ver = __STDC_VERSION__;
-#else
-    long stdc_ver = 0L;
-#endif
-
-    bool ok = warmup_is_c23_or_newer(stdc_ver);
-    char message[128] = {0};
-    int status = warmup_format_status(stdc_ver, message, sizeof(message));
-
-    if (!ok || status != 0) {
-        fprintf(stderr, "%s\n", message[0] != '\0' ? message : "C23 check failed");
-        return EXIT_FAILURE;
-    }
-
-    printf("%s\n", message);
-    return EXIT_SUCCESS;
+    /* TODO 1: оголосіть змінні width = 7 і height = 4 (сторони прямокутника). */
+    /* TODO 2: оголосіть змінну perimeter і обчисліть у ній периметр. */
+    /* TODO 3: замініть рядок нижче: надрукуйте perimeter через %d. */
+    printf("TODO\n");
+    return 0;
 }
