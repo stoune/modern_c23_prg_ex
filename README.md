@@ -1,6 +1,12 @@
 # Сучасне програмування мовою C (стандарт C23): код підручника
 
-Приклади коду й лабораторні роботи до україномовного підручника Петра Сасника [«Сучасне програмування мовою C (стандарт C23)»](https://dev.sasnyk.name/modern-c23/uk/latest/).
+<p align="center">
+  <a href="https://dev.sasnyk.name/modern-c23/uk/latest/">
+    <img src="assets/book-cover.svg" alt="Обкладинка підручника «Сучасне програмування мовою C (стандарт C23)»" width="220">
+  </a>
+</p>
+
+Приклади коду й лабораторні роботи до україномовного підручника Петра Сасника [«Сучасне програмування мовою C (стандарт C23)»](https://dev.sasnyk.name/modern-c23/uk/latest/). Читати книжку онлайн: [dev.sasnyk.name/modern-c23/uk/latest](https://dev.sasnyk.name/modern-c23/uk/latest/).
 
 ## Що потрібно
 
@@ -23,6 +29,19 @@ ninja --version
 git clone https://github.com/stoune/modern_c23_prg_ex.git
 cd modern_c23_prg_ex
 ```
+
+## Перевірка робочого місця
+
+Скрипт `scripts/check_env.sh` перевіряє Clang, CMake, Ninja, Git, pkg-config, налагоджувач і необов’язкові пакети. Скрипт можна стягнути без клонування репозиторію:
+
+```bash
+curl -fsSL -o check_env.sh https://raw.githubusercontent.com/stoune/modern_c23_prg_ex/main/scripts/check_env.sh
+bash check_env.sh
+```
+
+Прапорці `curl`: `-f` — помилка за HTTP-кодом 404 чи 500 замість збереження сторінки з помилкою, `-s` — без індикатора, `-S` — показувати помилку, `-L` — іти за перенаправленнями, `-o check_env.sh` — зберегти файл під цим іменем.
+
+Якщо репозиторій уже клоновано, запускайте скрипт звідти: `bash scripts/check_env.sh`. Код виходу `0` означає, що базові інструменти знайдено, `1` — що бракує принаймні одного з них.
 
 ## Розділ 1. Архітектура, перша програма та абстрактна машина
 
