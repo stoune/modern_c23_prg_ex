@@ -59,6 +59,20 @@ cmake --build build
 ./build/audit_env
 ```
 
+## Лабораторна робота № 0. Перший запуск без магії
+
+Каталог [`labs/lab00_warmup/`](labs/lab00_warmup/), умова — у файлі [`TASK.md`](labs/lab00_warmup/TASK.md). Ви реалізуєте дві функції у `src/warmup.c`. З кореня репозиторію виконайте:
+
+```bash
+cd labs/lab00_warmup
+cmake -S . -B build -G Ninja -DCMAKE_C_COMPILER=clang
+cmake --build build
+```
+
+Якщо ви клонували репозиторій, пропустіть в умові завантаження архіву та `git init`: файли вже на місці, а Git уже працює.
+
+Еталонного розв’язку тут немає, тому не вмикайте параметр CMake `USE_SOLUTION`: він призначений для викладача.
+
 ## Ліцензії
 
 Код поширюється за [ліцензією MIT](LICENSE), умови лабораторних робіт — за [CC BY-NC-ND 4.0](LICENSE-docs.md).
