@@ -69,7 +69,7 @@ fi
 if command -v docker >/dev/null 2>&1 && docker compose version >/dev/null 2>&1; then
     ok "Docker + Compose ($(docker --version))"
 else
-    warn "Docker не знайдено (потрібен лише для опційної веб-пісочниці; див. Додаток А.3.5)"
+    warn "Docker не знайдено (потрібен лише для опційної веб-пісочниці)"
 fi
 
 echo "==============================================="
