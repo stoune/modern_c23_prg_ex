@@ -50,6 +50,7 @@ bash check_env.sh
 | Файл | Що показує |
 |---|---|
 | [`hello.c`](examples/ch01_intro_architecture/hello.c) | Мінімальна програма: `main`, `printf`, код завершення |
+| [`sum.c`](examples/ch01_intro_architecture/sum.c) | Змінні `int`, присвоєння та друк чисел через `%d` |
 | [`bytes.c`](examples/ch01_intro_architecture/bytes.c) | Порядок байтів числа `0x12345678` у пам’яті |
 | [`sizes.c`](examples/ch01_intro_architecture/sizes.c) | Розміри байта й покажчика |
 | [`main.c`](examples/ch01_intro_architecture/main.c) | Аудит середовища: стандарт C, компілятор, розміри типів |

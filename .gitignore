@@ -9,6 +9,7 @@ build/
 
 # Програми, які створюють команди з README
 /examples/*/hello
+/examples/*/sum
 /examples/*/sizes
 /examples/*/bytes
 /examples/*/audit_env
