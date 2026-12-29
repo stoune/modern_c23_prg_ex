@@ -24,6 +24,41 @@ git clone https://github.com/stoune/modern_c23_prg_ex.git
 cd modern_c23_prg_ex
 ```
 
+## Розділ 1. Архітектура, перша програма та абстрактна машина
+
+Код до [розділу 1](https://dev.sasnyk.name/modern-c23/uk/latest/chapters/01-intro-architecture) лежить у каталозі [`examples/ch01_intro_architecture/`](examples/ch01_intro_architecture/).
+
+| Файл | Що показує |
+|---|---|
+| [`hello.c`](examples/ch01_intro_architecture/hello.c) | Мінімальна програма: `main`, `printf`, код завершення |
+| [`bytes.c`](examples/ch01_intro_architecture/bytes.c) | Порядок байтів числа `0x12345678` у пам’яті |
+| [`sizes.c`](examples/ch01_intro_architecture/sizes.c) | Розміри байта й покажчика |
+| [`main.c`](examples/ch01_intro_architecture/main.c) | Аудит середовища: стандарт C, компілятор, розміри типів |
+| [`build-stages.sh`](examples/ch01_intro_architecture/build-stages.sh) | Чотири окремі етапи трансляції `main.c` |
+| [`CMakeLists.txt`](examples/ch01_intro_architecture/CMakeLists.txt) | Збірка `main.c` через CMake і Ninja |
+
+Скомпілюйте й запустіть одну програму:
+
+```bash
+cd examples/ch01_intro_architecture
+clang -std=c23 -Wall -Wextra -Wpedantic -Werror hello.c -o hello
+./hello
+```
+
+У тому самому каталозі пройдіть чотири етапи трансляції. Проміжні файли з’являться в `build/audit-stages/`:
+
+```bash
+bash build-stages.sh
+```
+
+Зберіть аудит середовища через CMake:
+
+```bash
+cmake -S . -B build -G Ninja -DCMAKE_C_COMPILER=clang
+cmake --build build
+./build/audit_env
+```
+
 ## Ліцензії
 
 Код поширюється за [ліцензією MIT](LICENSE), умови лабораторних робіт — за [CC BY-NC-ND 4.0](LICENSE-docs.md).
